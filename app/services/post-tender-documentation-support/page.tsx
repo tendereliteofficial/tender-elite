@@ -233,7 +233,7 @@ const industries = [
   {
     name: "Pharmaceuticals",
     image: "/images/pharmaceuticals.png",
-    link: "/industries/pharmaceuticals"
+    link: "/industries/pharmaceutical"
   },
   {
     name: "Engineering",
