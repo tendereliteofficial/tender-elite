@@ -451,11 +451,18 @@ function Footer() {
         <span>© 2025 Tender Elite Consultancy. All rights reserved.</span>
 
         <div className="flex flex-wrap gap-6">
-          <Link href="/privacy-policy" className="transition-colors hover:text-[#D4A017]">
+          <Link
+            href="/privacy-policy"
+            className="transition-colors hover:text-[#D4A017]"
+          >
             Privacy Policy
           </Link>
-          <Link href="/terms" className="transition-colors hover:text-[#D4A017]">
-            Terms of Service
+
+          <Link
+            href="/disclaimer"
+            className="transition-colors hover:text-[#D4A017]"
+          >
+            Disclaimer
           </Link>
         </div>
       </div>

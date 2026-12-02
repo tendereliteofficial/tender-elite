@@ -1060,21 +1060,19 @@ function Footer() {
         </span>
 
         <div className="flex flex-wrap gap-6">
-
           <Link
-            href="app/privacy-policy"
+            href="/privacy-policy"
             className="transition-colors hover:text-[#D4A017]"
           >
             Privacy Policy
           </Link>
 
           <Link
-            href="app/disclaimer"
+            href="/disclaimer"
             className="transition-colors hover:text-[#D4A017]"
           >
             Disclaimer
           </Link>
-
         </div>
 
       </div>

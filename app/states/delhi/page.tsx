@@ -634,10 +634,10 @@ function Footer() {
           </Link>
 
           <Link
-            href="/terms"
+            href="/disclaimer"
             className="transition-colors hover:text-[#D4A017]"
           >
-            Terms of Service
+            Disclaimer
           </Link>
 
         </div>
